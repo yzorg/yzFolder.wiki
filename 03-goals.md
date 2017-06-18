@@ -11,7 +11,7 @@
 
 Electron is the best platform for innovation, but one of the least efficient when it comes to bundling & updates, considering a power user might end-up with 20 copies of chromium on their machine.  
 
-With this "electron-plan" project I plan to come up with tools to reuse the same electron shell.  You know how NPM deploys multiple versions of the same library in different ways: as a "sibling dependency" if the version can be shared, or as a "child dependency" inside the parent module folder if it the versions are incompatible?  I'd like this set of APIs and "platform" code to make those decisions for electron apps.  The goal is to allow multiple "web platform apps" live side-by-side and share the same electron shell, and to allow reuse of shared module dependencies across the installed applications.
+With this "electron-plan" project I plan to come up with tools to reuse the same electron shell.  You know how NPM deploys multiple versions of the same library in different ways: as a "sibling dependency" if the version can be shared, or as a "child dependency" inside the parent module folder if it the versions are incompatible?  I'd like this set of APIs and "platform" code to make those decisions for electron apps.  The goal is to allow multiple "web platform apps" to live side-by-side and share the same electron shell, and to allow reuse of shared module dependencies across the installed applications.
 
 Eventually I'd like to see this platform expand beyond the "Electron + npm" runtime.  In 2-3 years I hope electron-plan could also manage applications that have a "web platform front-end" backed by **"local HTTPS"** back-end/server.  In other words, an app comprised of an Electron front-end talking to local service in GoLang/Python/etc.
 
