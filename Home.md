@@ -1,6 +1,7 @@
-# Current v0.0.x, aka "alpha"
+# Current
 
-My current focus is <https://github.com/yzorg/yzFolder>.
+My current focus is <https://github.com/yzorg/yzFolder>.  
+version: v0.0.x, aka "alpha"
 
 ## Theme 
 
