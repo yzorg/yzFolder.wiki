@@ -34,6 +34,4 @@ I'm not happy with the options available to efficiently leverage "web platform" 
 Notice the "wings" (far left & far right) are the oldest and most mature, and new options are appearing in the middle.  In my opinion the middle is where we could start combining technologies in ways that could see a resurgence of innovation in desktop computing.  Browser PWA features are innovative, but also long overdue, considering they're replacing <span id="appcache-unvialbe">"application cache" features from 2014 that proved unviable.</span>
 
 > <p style="font-size: 0.75rem">Specifically, \*AppCache\* couldn't handle many real-world update scenarios, the type of content changes or JS changes that require custom code or application updates in app store apps).<br>
-> <br>
-> Related: "Safe Updates" in [../roadmap.md](../roadmap.md).</p>
 
