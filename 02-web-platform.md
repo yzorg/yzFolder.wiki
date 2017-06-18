@@ -36,7 +36,7 @@ Notice the "wings" (far left & far right) are the oldest and most mature, and ne
     * many more...
 1. Native
 
-## PWA predecessor: Brower "Appliation Cache" (RIP)
+## PWA predecessor: Brower "Application Cache" (RIP)
 
 The specific failure of AppCache (the predecessor to service worker, the deployment "platform technology" of PWAs) is that "AppCache" couldn't handle many real-world update scenarios (specifically when "code", content, and application data where "mixed" in a URL "tree".  These are often the type of content changes or JS changes that require application updates in app stores.
 
