@@ -25,7 +25,7 @@ Notice the "wings" (far left & far right) are the oldest and most mature, and ne
     * But the learning curve for an app author is steep.  Developers don't just to write the app, but manage:
         * updaters, i.e. <https://github.com/Squirrel>
         * complex runtime hierarchy: V8 / Chromium / NodeJS / NPM
-        * And face unprecidented hurdles, like our package manager (the [npm cli](https://docs.npmjs.com/cli/npm)), can't filter out packages that include C/C++ code bound to nodejs (and even: to specific versions of node).
+        * Electron cannot run packages that include C/C++ code bound to nodejs (and even: to specific versions of node).  And NPM, our package manager, is no help.
 1. <strike>Chrome App</strike>
     * [Chrome Apps are retired in favor of PWAs](https://blog.chromium.org/2016/08/from-chrome-apps-to-web.html).  Which is great for "self contained" apps, where the web is the ecosystem, but not like Electron, we can't combine local resources that work together.
 1. \#hybrid
