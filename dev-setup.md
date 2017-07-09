@@ -10,6 +10,10 @@ My (yzorg) recommendations for contributing to the project.
 
 ```
 npm i -g electron@beta
+on mac os, sudo needed 
+to avoid access issue - added unsafe-perm attribute
+'sudo npm install -g electron@beta --unsafe-perm=true --allow-root' 
+
 npm i -g typescript
 ```
 
